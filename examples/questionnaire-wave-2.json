@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "package_id": "repair-r2",
+  "questions": [
+    {
+      "question_id": "has-stand",
+      "wording": "Do you use a repair stand?",
+      "type": "BOOLEAN",
+      "unit": null,
+      "scale": 0,
+      "options": [],
+      "repeat_group_id": null,
+      "visible_if": null
+    },
+    {
+      "question_id": "stand-span",
+      "wording": "What is the stand width in millimetres?",
+      "type": "DECIMAL",
+      "unit": "mm",
+      "scale": 1,
+      "options": [],
+      "repeat_group_id": null,
+      "visible_if": {
+        "op": "EQ",
+        "question_id": "has-stand",
+        "value": {
+          "type": "BOOLEAN",
+          "value": true
+        }
+      }
+    },
+    {
+      "question_id": "repairs",
+      "wording": "How many repair sessions did you attend?",
+      "type": "INTEGER",
+      "unit": null,
+      "scale": 0,
+      "options": [],
+      "repeat_group_id": null,
+      "visible_if": null
+    }
+  ],
+  "repeat_groups": []
+}

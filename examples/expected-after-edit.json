@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "visibility": [
+    {
+      "question_id": "stand-span",
+      "activation": "FALSE",
+      "active": false,
+      "reason": "has-stand is answered false after the edit"
+    }
+  ],
+  "historical_question_ids": [
+    "stand-span"
+  ],
+  "migrated_values": [],
+  "counts": {
+    "considered": "3",
+    "directly_comparable": "2",
+    "converted": "0",
+    "unresolved": "0",
+    "excluded": "1"
+  }
+}

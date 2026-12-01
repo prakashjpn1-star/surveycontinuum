@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "response_revision_id": "repair-old-ans-r1",
+  "parent_revision_id": null,
+  "package_id": "repair-r1",
+  "wave_id": "repair-wave-1",
+  "respondent_alias": "respondent-nag-8",
+  "answers": [
+    {
+      "question_id": "has-stand",
+      "repeat_row_id": null,
+      "status": "ANSWERED",
+      "value": {
+        "type": "BOOLEAN",
+        "value": true
+      }
+    },
+    {
+      "question_id": "stand-span",
+      "repeat_row_id": null,
+      "status": "ANSWERED",
+      "value": {
+        "type": "DECIMAL",
+        "value": "18.5"
+      }
+    },
+    {
+      "question_id": "repairs",
+      "repeat_row_id": null,
+      "status": "ANSWERED",
+      "value": {
+        "type": "INTEGER",
+        "value": "0"
+      }
+    }
+  ]
+}

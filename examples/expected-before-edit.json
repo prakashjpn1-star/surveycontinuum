@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "visibility": [
+    {
+      "question_id": "stand-span",
+      "activation": "TRUE",
+      "active": true,
+      "reason": "has-stand is answered true"
+    }
+  ],
+  "historical_question_ids": [],
+  "migrated_values": [
+    {
+      "question_id": "stand-span",
+      "new_value": {
+        "type": "DECIMAL",
+        "value": "185.0"
+      }
+    }
+  ],
+  "counts": {
+    "considered": "3",
+    "directly_comparable": "2",
+    "converted": "1",
+    "unresolved": "0",
+    "excluded": "0"
+  }
+}

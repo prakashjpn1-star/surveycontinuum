@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "migration_revision_id": "stand-cm-mm-r1",
+  "source_package_id": "repair-r1",
+  "target_package_id": "repair-r2",
+  "reviewer_id": "reviewer-nashik",
+  "rules": [
+    {
+      "kind": "UNIT_FACTOR",
+      "source_question_id": "stand-span",
+      "target_question_id": "stand-span",
+      "factor": {
+        "numerator": "10",
+        "denominator": "1"
+      }
+    }
+  ]
+}
